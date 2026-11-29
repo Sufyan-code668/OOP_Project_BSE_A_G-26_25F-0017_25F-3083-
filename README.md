@@ -22,7 +22,7 @@ The Locker Heist is a single-player detective mystery game developed in C++ usin
 - heist.h — Class declarations and definitions.
 - heist.cpp — Class implementations.
 - main.cpp — Main driver program.
-- Text files — Game data, clues, rules, and scoreboard.
+- Text files — about, character, clues, rules, and scoreboard.
 - docs/ — UML class diagram and documentation.
 
 ## Build and Run Instructions
@@ -31,11 +31,6 @@ The Locker Heist is a single-player detective mystery game developed in C++ usin
 3. Ensure the game data text files are available in the program's working directory.
 4. Build the project using Build Solution.
 5. Run the program using Ctrl + F5.
-
-## Known Limitations
-- [Write the actual known limitation.]
-- [Write another limitation, if applicable.]
-- [Document any incomplete functionality.]
 
 ## Project Documentation
 The UML Class Diagram and project report are included in the documentation section or supplied separately as required.
